@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#3A2440">
   <title>Privacy policy · Freely</title>
-  <meta name="description" content="How Freely handles your data: no account, no ads, no tracking. Your period dates stay on your iPhone and your own iCloud.">
+  <meta name="description" content="How Freely handles your data: no account, no ads, no tracking. Your period dates stay on your phone and your own iCloud or Google backup.">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=10">
 </head>
@@ -26,7 +26,7 @@
     <div class="wrap narrow">
       <p class="kicker">Privacy</p>
       <h1>Privacy policy</h1>
-      <p>Last updated: 26 November 2026</p>
+      <p>Last updated: 27 November 2026</p>
     </div>
   </div>
 
@@ -39,22 +39,22 @@
       <h2>The short version</h2>
       <ul>
         <li>Freely has <strong>no account, no ads, no analytics and no tracking.</strong></li>
-        <li>Your period dates are stored <strong>on your iPhone</strong> and, if iCloud is on, <strong>in your own private iCloud</strong>.</li>
-        <li><strong>We can't see your data.</strong> We have no server that receives it, and Apple doesn't give us access to your private iCloud.</li>
+        <li>Your period dates are stored <strong>on your phone</strong>. On iPhone, if iCloud is on, also <strong>in your own private iCloud</strong>. On Android, in your phone's <strong>encrypted backup to your own Google account</strong>.</li>
+        <li><strong>We can't see your data.</strong> We have no server that receives it, and neither Apple nor Google gives us access to your iCloud or your backup.</li>
         <li>You can <strong>export</strong> your data or <strong>delete all of it</strong> at any time from Settings in the app.</li>
       </ul>
     </div>
 
     <h2>What Freely stores</h2>
     <div class="table"><table>
-      <thead><tr><th scope="col">Data</th><th scope="col">Where it's stored</th><th scope="col">Synced to iCloud?</th></tr></thead>
+      <thead><tr><th scope="col">Data</th><th scope="col">Where it's stored</th><th scope="col">Backed up?</th></tr></thead>
       <tbody>
-        <tr><td>Period start and end dates you log</td><td>On your iPhone</td><td>Yes, to your private iCloud database, if iCloud is on</td></tr>
-        <tr><td>Your usual period and cycle length</td><td>On your iPhone</td><td>No</td></tr>
-        <tr><td>Whether app lock is on, whether you finished setup</td><td>On your iPhone</td><td>No</td></tr>
+        <tr><td>Period start and end dates you log</td><td>On your phone</td><td>iPhone: to your private iCloud database, if iCloud is on. Android: in your encrypted Google backup, if backup is on</td></tr>
+        <tr><td>Your usual period and cycle length</td><td>On your phone</td><td>iPhone: no. Android: in your encrypted Google backup</td></tr>
+        <tr><td>Whether app lock is on, whether you finished setup</td><td>On your phone</td><td>iPhone: no. Android: in your encrypted Google backup</td></tr>
       </tbody>
     </table></div>
-    <p>Freely works out estimates (your next period, cycle day, phases) on your iPhone from these dates. They are never sent anywhere.</p>
+    <p>Freely works out estimates (your next period, cycle day, phases) on your phone from these dates. They are never sent to us or anyone else.</p>
     <p>Freely does <strong>not</strong> collect your name, email, phone number, location, contacts, photos, advertising identifier,
       or any information about how you use the app.</p>
 
@@ -65,23 +65,39 @@
       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
     <p>If iCloud is off or you're signed out, everything stays on your iPhone only.</p>
 
-    <h2>Face ID, Touch ID and passcode</h2>
-    <p>If you turn on app lock, iOS checks your Face ID, Touch ID or passcode. Freely only receives a yes or a no.
+    <h2>Android backup</h2>
+    <p>On Android, Freely uses Android's own backup to your Google account, so your periods come back when you set up a new phone.
+      Freely only allows this backup when Android can <strong>end-to-end encrypt</strong> it with your phone's screen lock,
+      so Google can't read it and neither can we. You can turn backup off in your phone's Settings → Google → Backup.
+      Google's handling of backups is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+    <p>To move from iPhone to Android, export a JSON file on the iPhone and import it in Freely on Android (Settings → Import).
+      The file goes only where you send it.</p>
+
+    <h2>Your watch</h2>
+    <p>If you use Freely on an Apple Watch or a Wear OS watch, your phone sends the watch your logged dates and usual lengths,
+      and the watch sends back any period you log on it. This goes directly between your own phone and watch
+      (Apple's Watch Connectivity on Apple Watch, Google's Wearable Data Layer on Wear OS). Watch-face complications show only
+      a ring of dots and a day count, never the word "period".</p>
+
+    <h2>App lock: face, fingerprint and passcode</h2>
+    <p>If you turn on app lock, your phone checks your face, fingerprint, passcode or screen lock (Face ID or Touch ID on iPhone;
+      Android's biometric prompt on Android). Freely only receives a yes or a no.
       Your face, fingerprint and passcode are never shared with Freely or with us.</p>
 
     <h2>Sharing</h2>
     <p>We don't sell, rent or share your data with anyone, because we don't have it. Freely contains no third-party code
       for analytics, advertising or crash reporting.</p>
-    <p>When you use <strong>Export my data</strong>, Freely creates a CSV or JSON file and opens the iOS share sheet.
+    <p>When you use <strong>Export my data</strong>, Freely creates a CSV or JSON file and opens your phone's share sheet.
       Where that file goes is up to you.</p>
     <p>If you choose to share crash reports and app analytics with app developers in your iPhone settings, Apple may send us
       anonymous crash reports. These don't include your period data.</p>
 
     <h2>Deleting your data</h2>
     <ul>
-      <li><strong>In the app:</strong> Settings → Delete all my data removes every period from your iPhone and from your iCloud.</li>
+      <li><strong>In the app:</strong> Settings → Delete all my data removes every period from your phone, and from your iCloud on iPhone. On Android, your next backup no longer contains them.</li>
       <li><strong>Deleting the app</strong> removes the data stored on your iPhone. Data in iCloud stays until you delete it in the app
-        first, or remove it in iPhone Settings → (your name at the top) → iCloud → Manage Storage → Freely.</li>
+        first, or remove it in iPhone Settings → (your name at the top) → iCloud → Manage Storage → Freely.
+        On Android, uninstalling removes the data on your phone; Android deletes the app's backup from your Google account after a while.</li>
     </ul>
 
     <h2>Not medical advice</h2>
