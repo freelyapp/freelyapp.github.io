@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Freely · A quiet place for your cycle</title>
   <meta name="description" content="Freely is a private period tracker for iPhone. Log your period, see when the next one is likely. No account, no ads. Your data stays on your iPhone and your own iCloud.">
+  <meta name="theme-color" content="#3A2440">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
+      <a class="brand" href="./"><img src="logo-light.svg" alt=""><span class="word">freely</span></a>
       <nav class="site" aria-label="Main">
         <a href="./" aria-current="page">Home</a>
         <a href="privacy.html">Privacy</a>
@@ -20,74 +21,171 @@
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="hero">
-      <div>
-        <p class="kicker">Period tracker for iPhone</p>
-        <h1>A quiet place<br>for <em>your cycle.</em></h1>
-        <p class="lead">Log your period and see when the next one is likely. No account, no ads,
-          nobody reading your data. Everything stays on your iPhone and your own iCloud.</p>
-        <span class="badge" aria-disabled="true">Coming soon to the App Store</span>
-        <p class="note">Free. In English, हिन्दी and ગુજરાતી.</p>
+  <main>
+    <div class="hero night">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="copy">
+          <div class="moons" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><circle cx="10" cy="10" r="10" fill="var(--coral)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+          </div>
+          <h1>A quiet place <span class="keep">for <em>your cycle.</em></span></h1>
+          <p class="lead">Log your period and see when the next one is likely. No account, no ads, nobody reading your data.
+            Everything stays on your iPhone and your own iCloud.</p>
+          <div class="cta">
+            <span class="store" role="text">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18.2" r="1" fill="currentColor"/></svg>
+              <span><small>Coming soon to the</small><strong>App Store</strong></span>
+            </span>
+            <span class="langs">Free · English, हिन्दी, ગુજરાતી</span>
+          </div>
+        </div>
+        <div class="phones" aria-hidden="true">
+          <div class="device back"><img src="images/calendar.jpg" alt="" width="660" height="1434"></div>
+          <div class="device front"><img src="images/today.jpg" alt="" width="660" height="1434"></div>
+        </div>
       </div>
-      <div class="phone"><img src="images/today.jpg" width="330" height="717"
-        alt="Freely's Today screen: a moon showing cycle day 18, and the words: Your period is likely in 10–12 days, around 6–8 December."></div>
     </div>
 
-    <section aria-labelledby="what">
-      <h2 id="what">Simple on purpose</h2>
-      <p class="lead">Freely does a few things and does them gently.</p>
-      <div class="features">
-        <div class="card"><div class="dot"></div><h3>Log in one tap</h3>
-          <p>Did it start today? Yesterday? Tap once. Pick older dates on a calendar.</p></div>
-        <div class="card"><div class="dot plum"></div><h3>Your cycle as a moon</h3>
-          <p>Every day of the calendar shows the moon of your cycle, so you can see where you are at a glance.</p></div>
-        <div class="card"><div class="dot"></div><h3>Honest estimates</h3>
-          <p>Freely shows a range of dates, not a promise. It learns from the dates you log.</p></div>
-        <div class="card"><div class="dot plum"></div><h3>Lock with Face ID</h3>
-          <p>Turn on the lock and only you can open Freely. It's hidden in the app switcher too.</p></div>
-        <div class="card"><div class="dot"></div><h3>Your language</h3>
-          <p>English, Hindi and Gujarati. Freely follows your iPhone's language.</p></div>
-        <div class="card"><div class="dot plum"></div><h3>Take your data with you</h3>
-          <p>Export every period you've logged as CSV or JSON, or delete it all, any time.</p></div>
+    <section class="wrap">
+      <div class="intro">
+        <p class="kicker">Simple on purpose</p>
+        <h2>Everything you need. Nothing you don't.</h2>
+        <p>Freely does a few things, gently and well. No feeds, no streaks, no pop-ups asking for more.</p>
+      </div>
+
+      <div class="feature">
+        <div class="visual">
+          <div class="device"><img src="images/today.jpg" width="660" height="1434" loading="lazy"
+            alt="Freely's Today screen: a moon showing cycle day 18, and the words: Your period is likely in 10–12 days, around 6–8 December."></div>
+        </div>
+        <div>
+          <p class="kicker">Today</p>
+          <h2>Know when it's likely coming.</h2>
+          <p>Freely shows a range of dates, not a promise, and gets better each time you log. Your cycle is drawn as a moon,
+            so you can see where you are at a glance.</p>
+          <ul>
+            <li>Your next period as an honest range</li>
+            <li>Cycle day and phase, always marked as estimates</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div class="visual">
+          <div class="device"><img src="images/log.jpg" width="660" height="1434" loading="lazy"
+            alt="Logging a period: Did your period start today? With buttons for today, yesterday, 2 days ago and earlier."></div>
+        </div>
+        <div>
+          <p class="kicker">Logging</p>
+          <h2>Log it in one tap.</h2>
+          <p>Did it start today? Tap once. Yesterday or two days ago? Also one tap. For older dates, pick the first and last day on a calendar.</p>
+          <ul>
+            <li>Freely asks when it ended, so you don't have to remember</li>
+            <li>Undo straight away if you tap the wrong day</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="visual">
+          <div class="device"><img src="images/calendar.jpg" width="660" height="1434" loading="lazy"
+            alt="The calendar: each day shows a small moon, with logged period days in coral, and a history of past periods."></div>
+        </div>
+        <div>
+          <p class="kicker">Calendar</p>
+          <h2>A month of moons.</h2>
+          <p>Every day shows the moon of your cycle that day. Below it, your history: how long your cycles usually are, and every period you've logged.</p>
+          <ul>
+            <li>See past periods and the next expected one</li>
+            <li>Tap any period to change it</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div class="visual">
+          <div class="device"><img src="images/lock.jpg" width="660" height="1434" loading="lazy"
+            alt="The lock screen: the Freely logo on a night sky, with an Unlock button."></div>
+        </div>
+        <div>
+          <p class="kicker">App lock</p>
+          <h2>Locked with Face ID.</h2>
+          <p>Turn on the lock and only you can open Freely. When you switch apps, Freely shows just its logo, so nobody glances at your cycle.</p>
+          <ul>
+            <li>Face ID, Touch ID or your iPhone passcode</li>
+            <li>Hidden in the app switcher</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <div class="privacy-band" role="region" aria-labelledby="private">
-      <h2 id="private">Only you can see it</h2>
-      <p>Your cycle is personal. Freely was built so that it stays that way. We have no server that receives your data,
-        and we can't read your iCloud.</p>
-      <ul>
-        <li>No account or sign-up</li>
-        <li>No ads, no tracking, no analytics</li>
-        <li>Stored on your iPhone and your private iCloud</li>
-        <li>Export or delete everything in Settings</li>
-      </ul>
-      <p><a href="privacy.html">Read the privacy policy</a></p>
+    <div class="privacy night" role="region" aria-labelledby="private">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="wrap">
+        <div>
+          <p class="kicker">Privacy</p>
+          <h2 id="private">Only you can see it.</h2>
+          <p>Your cycle is personal, so Freely keeps it that way. There's no Freely server receiving your data, and we can't read your iCloud.
+            Not even us.</p>
+          <p><a href="privacy.html">Read the privacy policy</a></p>
+        </div>
+        <div class="promises">
+          <div class="promise"><b>1</b><span>No account or sign-up</span></div>
+          <div class="promise"><b>2</b><span>No ads, no tracking, no analytics</span></div>
+          <div class="promise"><b>3</b><span>Stored on your iPhone and your private iCloud</span></div>
+          <div class="promise"><b>4</b><span>Export or delete everything, any time</span></div>
+        </div>
+      </div>
     </div>
 
-    <section aria-labelledby="look">
-      <h2 id="look">A look inside</h2>
-      <div class="gallery">
-        <figure><img src="images/calendar.jpg" width="660" height="1434" loading="lazy"
-          alt="The calendar: each day shows a small moon, with logged period days in coral."><figcaption>The moon calendar</figcaption></figure>
-        <figure><img src="images/log.jpg" width="660" height="1434" loading="lazy"
-          alt="Logging a period: Did your period start today? With buttons for today, yesterday, 2 days ago and earlier."><figcaption>Log in one tap</figcaption></figure>
-        <figure><img src="images/lock.jpg" width="660" height="1434" loading="lazy"
-          alt="The lock screen: the Freely logo on a night sky, with an Unlock button."><figcaption>Face ID lock</figcaption></figure>
-        <figure><img src="images/night.jpg" width="660" height="1434" loading="lazy"
-          alt="The Today screen in dark mode."><figcaption>Dark mode</figcaption></figure>
+    <section class="wrap languages">
+      <div class="intro">
+        <p class="kicker">Your language</p>
+        <h2>Speaks the way you do.</h2>
+        <p>Freely is in English, Hindi and Gujarati, and simply follows your iPhone's language. Numbers and dates too.</p>
+      </div>
+      <div class="hello">
+        <div><q>Your cycle</q><span>English</span></div>
+        <div lang="hi"><q>आपका चक्र</q><span>हिन्दी</span></div>
+        <div lang="gu"><q>તમારું ચક્ર</q><span>ગુજરાતી</span></div>
       </div>
     </section>
 
-    <p class="disclaimer">Freely's estimates are based only on the dates you log. They are not medical advice and must not be
-      used for contraception or to plan or avoid pregnancy.</p>
+    <section class="wrap closing">
+      <div class="moons" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><circle cx="10" cy="10" r="10" fill="var(--coral)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+      </div>
+      <h2>Your cycle, kept quietly.</h2>
+      <p>Freely is free, with no in-app purchases. Coming soon for iPhone.</p>
+      <span class="store" role="text">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18.2" r="1" fill="currentColor"/></svg>
+        <span><small>Coming soon to the</small><strong>App Store</strong></span>
+      </span>
+      <p class="disclaimer">Freely's estimates are based only on the dates you log. They are not medical advice and must not be
+        used for contraception or to plan or avoid pregnancy.</p>
+    </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Freely</span>
+      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
       <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav>
+      <span>© 2026 Freely</span>
     </div>
   </footer>
 </body>

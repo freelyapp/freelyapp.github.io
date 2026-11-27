@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3A2440">
   <title>Support · Freely</title>
   <meta name="description" content="Help with Freely, the private period tracker: logging, estimates, iCloud sync, app lock, export and deleting your data.">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
+      <a class="brand" href="./"><img src="logo-light.svg" alt=""><span class="word">freely</span></a>
       <nav class="site" aria-label="Main">
         <a href="./">Home</a>
         <a href="privacy.html">Privacy</a>
@@ -20,9 +21,16 @@
     </div>
   </header>
 
+  <div class="page-head night">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="wrap narrow">
+      <p class="kicker">Support</p>
+      <h1>How can we help?</h1>
+      <p>Answers to common questions. Can't find yours? Write to us at the bottom of this page.</p>
+    </div>
+  </div>
+
   <main class="wrap narrow page">
-    <h1>Support</h1>
-    <p class="updated">Answers to common questions. Can't find yours? Write to us at the bottom of this page.</p>
 
     <h2>Logging</h2>
     <details>
@@ -80,7 +88,7 @@
     </details>
 
     <div class="contact">
-      <h2 style="margin-top:0">Contact us</h2>
+      <h2>Contact us</h2>
       <p>Write to <a href="mailto:[contact email]">[contact email]</a>. We read every message.
         Please don't send health details you'd rather keep private; we don't need them to help.</p>
     </div>
@@ -88,8 +96,9 @@
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Freely</span>
+      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
       <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy policy</a></nav>
+      <span>© 2026 Freely</span>
     </div>
   </footer>
 </body>

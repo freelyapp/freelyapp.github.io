@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Freely">
+  <!-- "Orbit, refined": 11 day dots, today in coral at the top, a soft crescent over a faint full moon.
+       Light version for dark backgrounds (the night-sky header). -->
+  <style>
+    .m { fill: #D9A8DC; } .s { stroke: #D9A8DC; } .t { fill: #F2937F; }
+  </style>
+  <g class="m">
+    <circle cx="69" cy="17.09" r="4"/><circle cx="82.91" cy="31" r="4"/><circle cx="88" cy="50" r="4"/>
+    <circle cx="82.91" cy="69" r="4"/><circle cx="69" cy="82.91" r="4"/><circle cx="50" cy="88" r="4"/>
+    <circle cx="31" cy="82.91" r="4"/><circle cx="17.09" cy="69" r="4"/><circle cx="12" cy="50" r="4"/>
+    <circle cx="17.09" cy="31" r="4"/><circle cx="31" cy="17.09" r="4"/>
+    <circle cx="50" cy="52" r="22" opacity="0.2"/>
+  </g>
+  <path class="m s" d="M50 30 A22 22 0 0 0 50 74 A12 22 0 0 1 50 30 Z" stroke-width="3" stroke-linejoin="round"/>
+  <circle class="t" cx="50" cy="12" r="7"/>
+</svg>

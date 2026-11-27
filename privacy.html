@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3A2440">
   <title>Privacy policy · Freely</title>
   <meta name="description" content="How Freely handles your data: no account, no ads, no tracking. Your period dates stay on your iPhone and your own iCloud.">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
+      <a class="brand" href="./"><img src="logo-light.svg" alt=""><span class="word">freely</span></a>
       <nav class="site" aria-label="Main">
         <a href="./">Home</a>
         <a href="privacy.html" aria-current="page">Privacy</a>
@@ -20,15 +21,22 @@
     </div>
   </header>
 
+  <div class="page-head night">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="wrap narrow">
+      <p class="kicker">Privacy</p>
+      <h1>Privacy policy</h1>
+      <p>Last updated: 26 November 2026</p>
+    </div>
+  </div>
+
   <main class="wrap narrow page">
-    <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 26 November 2026</p>
 
     <p>Freely is a period tracker made by Hetasha ("we"). It was built so that your cycle stays yours.
       This policy explains what Freely stores, where, and who can see it.</p>
 
     <div class="summary">
-      <h2 style="margin-top:0">The short version</h2>
+      <h2>The short version</h2>
       <ul>
         <li>Freely has <strong>no account, no ads, no analytics and no tracking.</strong></li>
         <li>Your period dates are stored <strong>on your iPhone</strong> and, if iCloud is on, <strong>in your own private iCloud</strong>.</li>
@@ -38,14 +46,14 @@
     </div>
 
     <h2>What Freely stores</h2>
-    <table>
+    <div class="table"><table>
       <thead><tr><th scope="col">Data</th><th scope="col">Where it's stored</th><th scope="col">Synced to iCloud?</th></tr></thead>
       <tbody>
         <tr><td>Period start and end dates you log</td><td>On your iPhone</td><td>Yes, to your private iCloud database, if iCloud is on</td></tr>
         <tr><td>Your usual period and cycle length</td><td>On your iPhone</td><td>No</td></tr>
         <tr><td>Whether app lock is on, whether you finished setup</td><td>On your iPhone</td><td>No</td></tr>
       </tbody>
-    </table>
+    </table></div>
     <p>Freely works out estimates (your next period, cycle day, phases) on your iPhone from these dates. They are never sent anywhere.</p>
     <p>Freely does <strong>not</strong> collect your name, email, phone number, location, contacts, photos, advertising identifier,
       or any information about how you use the app.</p>
@@ -92,8 +100,9 @@
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Freely</span>
+      <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
       <nav aria-label="Footer"><a href="./">Home</a><a href="support.html">Support</a></nav>
+      <span>© 2026 Freely</span>
     </div>
   </footer>
 </body>
