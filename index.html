@@ -3,18 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Freely · A quiet place for your cycle</title>
-  <meta name="description" content="Freely is a private period tracker for iPhone. Log your period, see when the next one is likely. No account, no ads. Your data stays on your iPhone and your own iCloud.">
+  <title>Freely · The private period tracker for iPhone</title>
+  <meta name="description" content="Freely predicts your next period, draws your cycle as a moon, and never sees your data. No account, no ads, no trackers. Coming soon to iPhone.">
   <meta name="theme-color" content="#3A2440">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://freelyapp.github.io/">
+  <meta property="og:title" content="Freely · The private period tracker for iPhone">
+  <meta property="og:description" content="Know when it's coming. Keep it to yourself. No account, no ads, no trackers.">
+  <meta property="og:image" content="https://freelyapp.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Freely: a moon on a night sky and the words: The private period tracker.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css?v=8">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <header class="site">
     <div class="wrap">
       <a class="brand" href="./"><img src="logo-light.svg" alt=""><span class="word">freely</span></a>
       <nav class="site" aria-label="Main">
-        <a href="./" aria-current="page">Home</a>
+        <a href="#how" class="hide-sm">How it works</a>
+        <a href="#next" class="hide-sm">What's next</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
@@ -22,103 +34,127 @@
   </header>
 
   <main>
+    <!-- Hero -->
     <div class="hero night">
       <div class="stars" aria-hidden="true"></div>
+      <div class="stars stars-2" aria-hidden="true"></div>
       <div class="wrap">
         <div class="copy">
-          <div class="moons" aria-hidden="true">
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><circle cx="10" cy="10" r="10" fill="var(--coral)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
-          </div>
-          <h1>A quiet place <span class="keep">for <em>your cycle.</em></span></h1>
-          <p class="lead">Log your period and see when the next one is likely. No account, no ads, nobody reading your data.
-            Everything stays on your iPhone and your own iCloud.</p>
+          <p class="pill"><span class="live"></span>Coming soon to iPhone</p>
+          <h1>The <em>private</em> period tracker.</h1>
+          <p class="lead">Freely predicts your next period, draws your cycle as a moon, and never sees your data.
+            No account. No ads. No trackers.</p>
           <div class="cta">
-            <span class="store" role="text">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18.2" r="1" fill="currentColor"/></svg>
-              <span><small>Coming soon to the</small><strong>App Store</strong></span>
-            </span>
-            <span class="langs">Free · English, हिन्दी, ગુજરાતી</span>
+            <a class="button primary" href="mailto:hello.freelyapp@gmail.com?subject=Tell%20me%20when%20Freely%20launches">Get launch updates</a>
+            <a class="button ghost" href="#how">See how it works</a>
           </div>
+          <ul class="proof" aria-label="At a glance">
+            <li><strong>0</strong> ads</li>
+            <li><strong>0</strong> trackers</li>
+            <li><strong>0</strong> accounts</li>
+            <li><strong>3</strong> languages</li>
+          </ul>
         </div>
-        <div class="phones" aria-hidden="true">
-          <div class="device back"><img src="images/calendar.jpg" alt="" width="660" height="1434"></div>
-          <div class="device front"><img src="images/today.jpg" alt="" width="660" height="1434"></div>
+        <div class="stage" aria-hidden="true">
+          <svg class="big-moon" viewBox="0 0 200 200">
+            <defs>
+              <radialGradient id="moonGlow"><stop offset="0.55" stop-color="#C9A7CB" stop-opacity="0.35"/><stop offset="1" stop-color="#C9A7CB" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="100" cy="100" r="100" fill="url(#moonGlow)"/>
+            <circle cx="100" cy="100" r="56" fill="rgba(255,255,255,0.08)"/>
+            <path id="moonLit" fill="#EADCE6" d="M100 44 A56 56 0 0 1 100 156 A28 56 0 0 0 100 44 Z"/>
+          </svg>
+          <div class="device back float-2"><img src="images/calendar.jpg" alt="" width="660" height="1434"></div>
+          <div class="device front float-1"><img src="images/today.jpg" alt="" width="660" height="1434"></div>
         </div>
       </div>
     </div>
 
-    <section class="wrap">
-      <div class="intro">
-        <p class="kicker">Simple on purpose</p>
-        <h2>Everything you need. Nothing you don't.</h2>
-        <p>Freely does a few things, gently and well. No feeds, no streaks, no pop-ups asking for more.</p>
+    <!-- How it works -->
+    <section class="wrap" id="how">
+      <div class="intro reveal">
+        <p class="kicker">How it works</p>
+        <h2>Three taps a month. That's it.</h2>
+        <p>No daily check-ins, no streaks, no notifications nagging you. Freely does the counting, you get on with your life.</p>
       </div>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="num">1</span>
+          <h3>Log the day it starts</h3>
+          <p>One tap for today, yesterday or two days ago. Older dates on a calendar.</p>
+        </li>
+        <li class="reveal">
+          <span class="num">2</span>
+          <h3>See what's coming</h3>
+          <p>Your next period as an honest range of dates, your cycle day and phase, drawn as a moon.</p>
+        </li>
+        <li class="reveal">
+          <span class="num">3</span>
+          <h3>Tell it when it ends</h3>
+          <p>Freely asks a few days later. Every period you log makes the next estimate sharper.</p>
+        </li>
+      </ol>
+    </section>
 
-      <div class="feature">
+    <!-- Features -->
+    <section class="wrap" id="features">
+      <div class="feature panel coral reveal">
         <div class="visual">
           <div class="device"><img src="images/today.jpg" width="660" height="1434" loading="lazy"
             alt="Freely's Today screen: a moon showing cycle day 18, and the words: Your period is likely in 10–12 days, around 6–8 December."></div>
         </div>
-        <div>
-          <p class="kicker">Today</p>
-          <h2>Know when it's likely coming.</h2>
-          <p>Freely shows a range of dates, not a promise, and gets better each time you log. Your cycle is drawn as a moon,
-            so you can see where you are at a glance.</p>
+        <div class="text">
+          <p class="kicker">Predictions</p>
+          <h2>Know when it's coming.</h2>
+          <p>A clear range, not a false promise. Freely learns from your own cycles and drops outliers, so one odd month doesn't throw everything off.</p>
           <ul>
-            <li>Your next period as an honest range</li>
-            <li>Cycle day and phase, always marked as estimates</li>
+            <li>Next period, cycle day and phase on one screen</li>
+            <li>Gets sharper with every period you log</li>
           </ul>
         </div>
       </div>
 
-      <div class="feature flip">
-        <div class="visual">
-          <div class="device"><img src="images/log.jpg" width="660" height="1434" loading="lazy"
-            alt="Logging a period: Did your period start today? With buttons for today, yesterday, 2 days ago and earlier."></div>
-        </div>
-        <div>
-          <p class="kicker">Logging</p>
-          <h2>Log it in one tap.</h2>
-          <p>Did it start today? Tap once. Yesterday or two days ago? Also one tap. For older dates, pick the first and last day on a calendar.</p>
-          <ul>
-            <li>Freely asks when it ended, so you don't have to remember</li>
-            <li>Undo straight away if you tap the wrong day</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="feature">
+      <div class="feature panel plum flip reveal">
         <div class="visual">
           <div class="device"><img src="images/calendar.jpg" width="660" height="1434" loading="lazy"
             alt="The calendar: each day shows a small moon, with logged period days in coral, and a history of past periods."></div>
         </div>
-        <div>
-          <p class="kicker">Calendar</p>
-          <h2>A month of moons.</h2>
-          <p>Every day shows the moon of your cycle that day. Below it, your history: how long your cycles usually are, and every period you've logged.</p>
+        <div class="text">
+          <p class="kicker">Moon calendar</p>
+          <h2>Your month, at a glance.</h2>
+          <p>Every day shows the moon of your cycle. Periods in coral, the next one dashed in. Below it, your history and how regular you are.</p>
           <ul>
-            <li>See past periods and the next expected one</li>
-            <li>Tap any period to change it</li>
+            <li>Usual cycle length and period length, worked out for you</li>
+            <li>Tap any period to fix a date</li>
           </ul>
         </div>
       </div>
 
-      <div class="feature flip">
+      <div class="feature panel coral reveal">
+        <div class="visual">
+          <div class="device"><img src="images/log.jpg" width="660" height="1434" loading="lazy"
+            alt="Logging a period: Did your period start today? With buttons for today, yesterday, 2 days ago and earlier."></div>
+        </div>
+        <div class="text">
+          <p class="kicker">Logging</p>
+          <h2>One tap. Done.</h2>
+          <p>Freely asks one question: did it start today? Tap and you're done. Picked the wrong day? Undo is right there.</p>
+          <ul>
+            <li>Today, yesterday or 2 days ago in one tap</li>
+            <li>Freely asks when it ended, so you don't have to remember</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature panel plum flip reveal">
         <div class="visual">
           <div class="device"><img src="images/lock.jpg" width="660" height="1434" loading="lazy"
             alt="The lock screen: the Freely logo on a night sky, with an Unlock button."></div>
         </div>
-        <div>
+        <div class="text">
           <p class="kicker">App lock</p>
           <h2>Locked with Face ID.</h2>
-          <p>Turn on the lock and only you can open Freely. When you switch apps, Freely shows just its logo, so nobody glances at your cycle.</p>
+          <p>Only you can open Freely. In the app switcher it shows just its logo, so a glance at your phone gives nothing away.</p>
           <ul>
             <li>Face ID, Touch ID or your iPhone passcode</li>
             <li>Hidden in the app switcher</li>
@@ -127,55 +163,108 @@
       </div>
     </section>
 
-    <div class="privacy night" role="region" aria-labelledby="private">
+    <!-- What's next -->
+    <section class="wrap" id="next">
+      <div class="intro reveal">
+        <p class="kicker">What's next</p>
+        <h2>Freely, wherever you look.</h2>
+        <p>We're building Freely for your Home Screen and your wrist. Same privacy, same calm, one glance away.</p>
+      </div>
+      <div class="coming">
+        <article class="soon reveal">
+          <span class="tag">Coming soon</span>
+          <div class="mock" aria-hidden="true">
+            <div class="widget">
+              <div class="w-top">
+                <svg viewBox="0 0 20 20" class="w-moon"><circle cx="10" cy="10" r="10" fill="#EDE3E8"/><path d="M10 0 A10 10 0 0 1 10 20 A6 10 0 0 1 10 0 Z" fill="#8E6491" transform="matrix(-1 0 0 1 20 0)"/></svg>
+                <span>Day 18</span>
+              </div>
+              <p class="w-label">Next period</p>
+              <p class="w-value">10–12 days</p>
+              <p class="w-date">Around 6–8 Dec</p>
+            </div>
+          </div>
+          <h3>Home Screen widget</h3>
+          <p>Your cycle day and next period without opening the app. Small and medium sizes, light and dark.</p>
+        </article>
+        <article class="soon reveal">
+          <span class="tag">Coming soon</span>
+          <div class="mock" aria-hidden="true">
+            <div class="watch">
+              <div class="w-face">
+                <svg viewBox="0 0 100 100" class="orbit">
+                  <circle cx="50.00" cy="8.00" r="6" fill="#F2937F"/>
+                  <circle cx="71.00" cy="13.63" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="86.37" cy="29.00" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="92.00" cy="50.00" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="86.37" cy="71.00" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="71.00" cy="86.37" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="50.00" cy="92.00" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="29.00" cy="86.37" r="3.6" fill="#D9A8DC" opacity="1"/>
+                  <circle cx="13.63" cy="71.00" r="3.6" fill="#D9A8DC" opacity="0.3"/>
+                  <circle cx="8.00" cy="50.00" r="3.6" fill="#D9A8DC" opacity="0.3"/>
+                  <circle cx="13.63" cy="29.00" r="3.6" fill="#D9A8DC" opacity="0.3"/>
+                  <circle cx="29.00" cy="13.63" r="3.6" fill="#D9A8DC" opacity="0.3"/>
+                </svg>
+                <div class="w-center"><strong>18</strong><span>day</span></div>
+              </div>
+            </div>
+          </div>
+          <h3>Apple Watch app</h3>
+          <p>Glance at your wrist to see your cycle day, and log a period start with one tap.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <div class="privacy night" id="privacy" role="region" aria-labelledby="private">
       <div class="stars" aria-hidden="true"></div>
       <div class="wrap">
-        <div>
-          <p class="kicker">Privacy</p>
-          <h2 id="private">Only you can see it.</h2>
-          <p>Your cycle is personal, so Freely keeps it that way. There's no Freely server receiving your data, and we can't read your iCloud.
-            Not even us.</p>
+        <div class="reveal">
+          <p class="kicker">Private by design</p>
+          <h2 id="private">Your data never touches our servers.</h2>
+          <p>Because we don't have any. Your periods live on your iPhone and in your own private iCloud, where only you can read them.
+            Not even we can.</p>
           <p><a href="privacy.html">Read the privacy policy</a></p>
         </div>
-        <div class="promises">
-          <div class="promise"><b>1</b><span>No account or sign-up</span></div>
-          <div class="promise"><b>2</b><span>No ads, no tracking, no analytics</span></div>
-          <div class="promise"><b>3</b><span>Stored on your iPhone and your private iCloud</span></div>
-          <div class="promise"><b>4</b><span>Export or delete everything, any time</span></div>
+        <div class="promises reveal">
+          <div class="promise"><b>0</b><span>accounts. No sign-up, no email, no password.</span></div>
+          <div class="promise"><b>0</b><span>ads, trackers or analytics. None, ever.</span></div>
+          <div class="promise"><b>1</b><span>place your data lives: your iPhone and your iCloud.</span></div>
+          <div class="promise"><b>1</b><span>tap to export everything, or delete it all.</span></div>
         </div>
       </div>
     </div>
 
+    <!-- Languages -->
     <section class="wrap languages">
-      <div class="intro">
-        <p class="kicker">Your language</p>
-        <h2>Speaks the way you do.</h2>
-        <p>Freely is in English, Hindi and Gujarati, and simply follows your iPhone's language. Numbers and dates too.</p>
+      <div class="intro reveal">
+        <p class="kicker">Made for India</p>
+        <h2>Speaks your language.</h2>
+        <p>English, Hindi and Gujarati from day one. Freely follows your iPhone's language, down to the digits.</p>
       </div>
       <div class="hello">
-        <div><q>Your cycle</q><span>English</span></div>
-        <div lang="hi"><q>आपका चक्र</q><span>हिन्दी</span></div>
-        <div lang="gu"><q>તમારું ચક્ર</q><span>ગુજરાતી</span></div>
+        <div class="reveal"><q>Your cycle</q><span>English</span></div>
+        <div class="reveal" lang="hi"><q>आपका चक्र</q><span>हिन्दी</span></div>
+        <div class="reveal" lang="gu"><q>તમારું ચક્ર</q><span>ગુજરાતી · ૧૨૩</span></div>
       </div>
     </section>
 
-    <section class="wrap closing">
+    <!-- Closing -->
+    <section class="wrap closing reveal">
       <div class="moons" aria-hidden="true">
         <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><circle cx="10" cy="10" r="10" fill="var(--coral)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
-            <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><circle cx="10" cy="10" r="10" fill="var(--coral)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A6.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A0.00 10 0 0 1 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
+        <svg viewBox="0 0 20 20" width="40" height="40" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--moon-base)"/><path d="M10 0 A10 10 0 0 1 10 20 A5.00 10 0 0 0 10 0 Z" fill="var(--moon-lit)" transform="matrix(-1 0 0 1 20 0)"/></svg>
       </div>
-      <h2>Your cycle, kept quietly.</h2>
-      <p>Freely is free, with no in-app purchases. Coming soon for iPhone.</p>
-      <span class="store" role="text">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18.2" r="1" fill="currentColor"/></svg>
-        <span><small>Coming soon to the</small><strong>App Store</strong></span>
-      </span>
+      <h2>Be first to try Freely.</h2>
+      <p>Free, with no in-app purchases. Launching soon on the App Store. Drop us a line and we'll tell you the day it's out.</p>
+      <a class="button primary" href="mailto:hello.freelyapp@gmail.com?subject=Tell%20me%20when%20Freely%20launches">Get launch updates</a>
       <p class="disclaimer">Freely's estimates are based only on the dates you log. They are not medical advice and must not be
         used for contraception or to plan or avoid pregnancy.</p>
     </section>
@@ -184,9 +273,11 @@
   <footer class="site">
     <div class="wrap">
       <a class="brand" href="./"><img src="logo.svg" alt="">freely</a>
-      <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav>
+      <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:hello.freelyapp@gmail.com">Contact</a></nav>
       <span>© 2026 Freely</span>
     </div>
   </footer>
+
+  <script src="site.js?v=7" defer></script>
 </body>
 </html>
