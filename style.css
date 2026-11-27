@@ -265,6 +265,40 @@ details p { margin: 0; padding: 0 22px 20px; color: var(--muted); }
   .brand span.word { display: none; }
 }
 
+/* ---------- Android (Pixel-style frame; screenshots are 1080 x 2400) ---------- */
+.android-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 56px; align-items: start; }
+.android-row .pixel:nth-child(even) { margin-top: 48px; }
+.pixel { position: relative; margin: 0; padding: 7px; border-radius: 36px; background: #121014;
+  box-shadow: 0 0 0 1.5px #3b3340, 0 36px 70px -30px rgba(20, 8, 22, 0.7), 0 16px 32px -18px rgba(20, 8, 22, 0.4); }
+.pixel::before { content: ""; position: absolute; top: 15px; left: 50%; width: 9px; height: 9px; margin-left: -4.5px;
+  border-radius: 50%; background: #121014; box-shadow: inset 0 0 0 1.5px #2a2430; z-index: 1; }
+.pixel img { width: 100%; height: auto; aspect-ratio: 1080 / 2400; border-radius: 29px; }
+.android-more { display: grid; grid-template-columns: auto 1fr; gap: 48px; align-items: center; max-width: 860px;
+  margin: 64px auto 0; background: var(--surface); border: 1px solid var(--line); border-radius: 32px; padding: 32px 40px; }
+.round { margin: 0; width: 200px; aspect-ratio: 1; border-radius: 50%; padding: 12px; background: #0B090C;
+  box-shadow: 0 0 0 1.5px #3b3340, 0 24px 50px -24px rgba(20, 8, 22, 0.7); }
+.round img { width: 100%; height: 100%; border-radius: 50%; }
+.android-more ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.android-more li + li { margin-top: 8px; }
+.android-more strong { color: var(--ink); }
+@media (prefers-color-scheme: dark) {
+  .pixel, .round { box-shadow: 0 0 0 1.5px #5a4c5e, 0 36px 70px -30px rgba(0, 0, 0, 0.8), 0 0 50px -12px rgba(142, 100, 145, 0.35); }
+}
+@media (max-width: 960px) {
+  /* Swipe through the phones on small screens. */
+  .android-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; padding: 8px 28px 28px;
+    margin: 40px -28px 0; scrollbar-width: none; }
+  .android-row::-webkit-scrollbar { display: none; }
+  .android-row .pixel { flex: 0 0 230px; scroll-snap-align: center; }
+  .android-row .pixel:nth-child(even) { margin-top: 0; }
+  .android-more { grid-template-columns: 1fr; justify-items: center; gap: 28px; padding: 28px; margin-top: 32px; }
+  .round { width: 170px; }
+}
+@media (max-width: 560px) {
+  .android-row { padding: 8px 20px 24px; margin: 32px -20px 0; }
+  .android-row .pixel { flex-basis: 210px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .stars, .live, .float-1, .float-2 { animation: none; }
