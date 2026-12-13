@@ -1,6 +1,27 @@
 // Freely website: the hero moon moving through its phases, and sections fading in on scroll.
 // Both stay still for people who turn on Reduce Motion.
 (function () {
+  // Phone menu.
+  const menu = document.querySelector('.menu-btn');
+  const nav = document.getElementById('site-nav');
+  if (menu && nav) {
+    const setOpen = (open) => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', String(open)); };
+    menu.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); menu.focus(); } });
+  }
+
+  // Android / iPhone switch: shows every screenshot from the chosen platform and remembers it.
+  const root = document.documentElement;
+  const switches = document.querySelectorAll('.platform-switch button');
+  const sync = () => switches.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === root.dataset.platform)));
+  switches.forEach((b) => b.addEventListener('click', () => {
+    root.dataset.platform = b.dataset.set;
+    try { localStorage.setItem('freely-platform', b.dataset.set); } catch (e) {}
+    sync();
+  }));
+  sync();
+
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Fade sections in as they scroll into view.

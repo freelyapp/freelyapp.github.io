@@ -40,16 +40,36 @@ p { text-wrap: pretty; }
 .button.primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -12px rgba(242, 147, 127, 0.8); text-decoration: none; }
 .button.ghost { color: var(--night-ink); border: 1.5px solid rgba(255, 255, 255, 0.28); }
 .button.ghost:hover { background: rgba(255, 255, 255, 0.08); text-decoration: none; }
+.button.outline { color: var(--accent); border: 1.5px solid var(--accent); }
+.button.outline:hover { background: var(--selected); text-decoration: none; }
+
+/* ---------- Android / iPhone ----------
+   <html data-platform> is android, ios or mixed (set in the page head).
+   Anything with data-show appears only for the platforms it lists. */
+html[data-platform="android"] [data-show]:not([data-show~="android"]),
+html[data-platform="ios"] [data-show]:not([data-show~="ios"]),
+html[data-platform="mixed"] [data-show]:not([data-show~="mixed"]) { display: none !important; }
+.platform-switch { display: none; }
+.js .platform-switch { display: inline-flex; gap: 4px; margin-top: 26px; padding: 4px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); }
+.platform-switch button { min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px; background: none; cursor: pointer;
+  font: 600 16px/1 var(--sans); color: var(--muted); }
+.platform-switch button:hover { color: var(--ink); }
+.platform-switch button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
 
 /* ---------- Header ---------- */
 header.site { position: absolute; inset: 0 0 auto; z-index: 5; padding: 22px 0; }
-header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; position: relative; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--night-ink); text-decoration: none;
   font: 700 24px/1 var(--rounded); letter-spacing: -0.01em; }
 .brand img { width: 36px; height: 36px; }
 nav.site { display: flex; gap: 26px; font-size: 15px; font-weight: 500; }
 nav.site a { color: var(--night-muted); text-decoration: none; }
 nav.site a:hover, nav.site a[aria-current="page"] { color: var(--night-ink); }
+nav.site { align-items: center; }
+nav.site a.nav-beta { color: var(--coral); padding: 6px 14px; margin: -6px 0; border-radius: 999px; border: 1px solid rgba(242, 147, 127, 0.45); }
+nav.site a.nav-beta:hover { background: rgba(242, 147, 127, 0.12); }
+.menu-btn { display: none; }
 
 /* ---------- Night sky ---------- */
 .night {
@@ -99,12 +119,18 @@ nav.site a:hover, nav.site a[aria-current="page"] { color: var(--night-ink); }
 /* The two phones sit fully inside the hero: nothing is cut off. */
 .stage { position: relative; height: 760px; }
 .big-moon { position: absolute; width: 250px; height: 250px; right: -24px; top: -36px; }
-.stage .device { position: absolute; }
+.stage > .shot { position: absolute; }
 .stage .front { width: 286px; left: 8%; top: 100px; z-index: 2; }
 .stage .back { width: 250px; right: 6%; top: 150px; rotate: 6deg; opacity: 0.95; }
 .float-1 { animation: float 7s ease-in-out infinite; }
 .float-2 { animation: float 8s ease-in-out infinite; animation-delay: -3s; }
 @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+
+/* A screenshot slot holds an iPhone frame and an Android frame; only one shows. */
+.shot { width: 290px; }
+.shot > .device, .shot > .pixel { width: 100%; }
+.shot > .pixel { padding: 8px; border-radius: 44px; }
+.shot > .pixel img { border-radius: 36px; }
 
 /* ---------- iPhone frame (screenshots are 1320 x 2868) ---------- */
 .device { position: relative; width: 290px; padding: 9px; border-radius: 52px; background: #121014;
@@ -131,6 +157,7 @@ main > section.wrap { padding-top: 112px; scroll-margin-top: 24px; }
 
 /* Feature rows on tinted panels */
 #features { display: grid; gap: 28px; }
+#features > .intro { margin-bottom: 28px; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; border-radius: 40px; padding: 64px; overflow: hidden; }
 .feature.coral { background: var(--panel-coral); }
 .feature.plum { background: var(--panel-plum); }
@@ -165,6 +192,12 @@ main > section.wrap { padding-top: 112px; scroll-margin-top: 24px; }
 .w-face .moon-orbit { width: 64px; height: 64px; display: block; margin: 4px auto 2px; }
 .soon .w-face .w-label { font-size: 10px; }
 .soon .w-face .w-value { font-size: 17px; }
+.mock.watches { display: flex; gap: 24px; align-items: center; justify-content: center; }
+.mock .round { width: 164px; padding: 10px; }
+.switching { text-align: center; color: var(--muted); max-width: 40em; margin: 36px auto 0; }
+.switching strong { color: var(--ink); }
+.closing .cta { justify-content: center; }
+.closing .beta-note { font-size: 15px; margin: 18px auto 0; }
 .w-button { display: block; margin: 6px 8px 0; padding: 6px 0; border-radius: 999px; background: #F2937F; color: #2A0F2C; font-size: 11px; font-weight: 700; }
 
 /* Privacy band */
@@ -245,9 +278,20 @@ details p { margin: 0; padding: 0 22px 20px; color: var(--muted); }
   .feature.flip .visual { order: 0; }
   .feature .text p { margin-left: auto; margin-right: auto; }
   .feature ul { width: fit-content; margin-left: auto; margin-right: auto; text-align: left; }
-  .feature .device { width: 250px; }
+  .feature .shot { width: 250px; }
   .hello { grid-template-columns: 1fr; }
   .hide-sm { display: none; }
+  nav.site { flex-wrap: wrap; justify-content: flex-end; gap: 8px 18px; }
+  .js .menu-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid rgba(255, 255, 255, 0.28); background: rgba(255, 255, 255, 0.06); color: var(--night-ink); font: 600 16px/1 var(--sans); }
+  .js nav.site { display: none; position: absolute; top: calc(100% + 10px); left: 20px; right: 20px; flex-direction: column; align-items: stretch;
+    gap: 2px; padding: 10px; border-radius: 24px; background: #2A1A2E; border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.7); }
+  .js nav.site.open { display: flex; }
+  .js nav.site a { padding: 14px 16px; font-size: 17px; color: var(--night-ink); border-radius: 14px; }
+  .js nav.site a:hover { background: rgba(255, 255, 255, 0.06); }
+  .js nav.site a.nav-beta { margin: 6px 0 0; text-align: center; }
+  .mock .round { width: 140px; }
 }
 @media (max-width: 560px) {
   body { font-size: 17px; }
@@ -265,38 +309,17 @@ details p { margin: 0; padding: 0 22px 20px; color: var(--muted); }
   .brand span.word { display: none; }
 }
 
-/* ---------- Android (Pixel-style frame; screenshots are 1080 x 2400) ---------- */
-.android-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 56px; align-items: start; }
-.android-row .pixel:nth-child(even) { margin-top: 48px; }
+/* ---------- Android frames (Pixel-style phone, screenshots are 1080 x 2400; round Wear OS watch) ---------- */
 .pixel { position: relative; margin: 0; padding: 7px; border-radius: 36px; background: #121014;
   box-shadow: 0 0 0 1.5px #3b3340, 0 36px 70px -30px rgba(20, 8, 22, 0.7), 0 16px 32px -18px rgba(20, 8, 22, 0.4); }
-.pixel::before { content: ""; position: absolute; top: 15px; left: 50%; width: 9px; height: 9px; margin-left: -4.5px;
+.pixel::before { content: ""; position: absolute; top: 17px; left: 50%; width: 10px; height: 10px; margin-left: -5px;
   border-radius: 50%; background: #121014; box-shadow: inset 0 0 0 1.5px #2a2430; z-index: 1; }
 .pixel img { width: 100%; height: auto; aspect-ratio: 1080 / 2400; border-radius: 29px; }
-.android-more { display: grid; grid-template-columns: auto 1fr; gap: 48px; align-items: center; max-width: 860px;
-  margin: 64px auto 0; background: var(--surface); border: 1px solid var(--line); border-radius: 32px; padding: 32px 40px; }
 .round { margin: 0; width: 200px; aspect-ratio: 1; border-radius: 50%; padding: 12px; background: #0B090C;
   box-shadow: 0 0 0 1.5px #3b3340, 0 24px 50px -24px rgba(20, 8, 22, 0.7); }
 .round img { width: 100%; height: 100%; border-radius: 50%; }
-.android-more ul { margin: 0; padding-left: 20px; color: var(--muted); }
-.android-more li + li { margin-top: 8px; }
-.android-more strong { color: var(--ink); }
 @media (prefers-color-scheme: dark) {
   .pixel, .round { box-shadow: 0 0 0 1.5px #5a4c5e, 0 36px 70px -30px rgba(0, 0, 0, 0.8), 0 0 50px -12px rgba(142, 100, 145, 0.35); }
-}
-@media (max-width: 960px) {
-  /* Swipe through the phones on small screens. */
-  .android-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; padding: 8px 28px 28px;
-    margin: 40px -28px 0; scrollbar-width: none; }
-  .android-row::-webkit-scrollbar { display: none; }
-  .android-row .pixel { flex: 0 0 230px; scroll-snap-align: center; }
-  .android-row .pixel:nth-child(even) { margin-top: 0; }
-  .android-more { grid-template-columns: 1fr; justify-items: center; gap: 28px; padding: 28px; margin-top: 32px; }
-  .round { width: 170px; }
-}
-@media (max-width: 560px) {
-  .android-row { padding: 8px 20px 24px; margin: 32px -20px 0; }
-  .android-row .pixel { flex-basis: 210px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
